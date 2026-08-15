@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+*.user
+.worktrees/
+.claude/
+.DS_Store
